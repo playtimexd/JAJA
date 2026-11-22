@@ -11,13 +11,15 @@ const json = (obj, status, cors) => new Response(JSON.stringify(obj), { status, 
 
 
 // Workers AI text model. qwen3-30b-a3b-fp8 and melotts were deprecated on 2026-11-20; glm-4.7-flash is the
-// multilingual replacement. Reasoning is switched off when accepted (else retried without the option).
-const LLM = '@cf/zai-org/glm-4.7-flash';
+// multilingual model without a reasoning step; 25 s limit, then the caller falls back.
+const LLM = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';   // fast, no reasoning step (glm-4.7-flash took 95–185 s)
 async function runLLM(env, messages, max_tokens, temperature) {
   const model = env.AI_LLM || LLM;
-  let out;
-  try { out = await env.AI.run(model, { messages, max_tokens, temperature, chat_template_kwargs: { enable_thinking: false } }); }
-  catch { out = await env.AI.run(model, { messages, max_tokens, temperature }); }
+  // never let the child wait: past 25 s we give up (the caller falls back to OpenAI or a retry message)
+  const out = await Promise.race([
+    env.AI.run(model, { messages, max_tokens, temperature }),
+    new Promise((_, no) => setTimeout(() => no(new Error('llm timeout 25s')), 25000)),
+  ]);
   const raw = out?.response ?? out?.choices?.[0]?.message?.content ?? '';
   return String(typeof raw === 'string' ? raw : JSON.stringify(raw)).replace(/<think>[\s\S]*?<\/think>/g, '').trim();
 }
