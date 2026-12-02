@@ -25,7 +25,8 @@ export function hanzi(hz, py, cls = '') {
     if (isHan(c)) { last = el('ruby', {}, c, el('rt', {}, syl[k++].replace(/[，。、？！,.!?;:；：]+$/u, ''))); n.append(last); }
     else if (last && /[，。、？！,.!?;:；：」』）)…]/u.test(c)) {   // keep punctuation glued to the previous character
       const g = el('span', { class: 'hz-g' }); last.replaceWith(g); g.append(last, el('span', { class: 'hz-p' }, c)); last = g;
-    } else { n.append(c); last = null; }
+    } else if (/[\p{L}\p{N}]/u.test(c)) { last = el('ruby', {}, c, el('rt', {}, ' ')); n.append(last); }   // digits / Latin sit on the same baseline as the characters
+    else { n.append(c); last = null; }
   }
   return n;
 }

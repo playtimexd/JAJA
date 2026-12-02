@@ -85,7 +85,7 @@ export async function collect({ sets = ['books', 'why', 'prompts', 'arts'], grad
   }
   if (sets.includes('prompts')) {
     // texts that come back again and again in the generated exercises (≥ 8 % of a unit's questions)
-    const subj = { francais: 'fr-CA', francais2: 'fr-CA', francais3: 'fr-CA', francais4: 'fr-CA', francais5: 'fr-CA', francais6: 'fr-CA', math: null, anglais: 'en-CA', anglais2: 'en-CA', anglais3: 'en-CA', 'anglais-catch': 'en-CA', chinois: 'zh-CN', chinois2: 'zh-CN', chinois3: 'zh-CN' };
+    const subj = { francais: 'fr-CA', francais2: 'fr-CA', francais3: 'fr-CA', francais4: 'fr-CA', francais5: 'fr-CA', francais6: 'fr-CA', math: null, math2: null, anglais: 'en-CA', anglais2: 'en-CA', anglais3: 'en-CA', 'anglais-catch': 'en-CA', anglais4: 'en-CA', chinois: 'zh-CN', chinois2: 'zh-CN', chinois3: 'zh-CN', chinois4: 'zh-CN' };
     if (grade !== 2) Object.assign(subj, { 'g3/francais': 'fr-CA', 'g3/math': null, 'g3/anglais': 'en-CA', 'g3/chinois': 'zh-CN' });   // 3e année
     for (const [file, speech] of Object.entries(subj)) {
       if (!fs.existsSync(new URL(`js/content/${file}.js`, root))) continue;

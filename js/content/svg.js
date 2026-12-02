@@ -244,7 +244,7 @@ export function symFigure(inner, right, { axis = true, half = false, color = C.p
 
 // Bar chart with a custom vertical scale. data = [{label, value}], max/step = axis (e.g. max 50, step 10).
 export function barChartScaled(data, { max = 50, step = 10 } = {}) {
-  const W = 70 + data.length * 78, H = 270, base = 220, top = 20, unit = (base - top) / max;
+  const W = 70 + data.length * 78, H = 280, base = 220, top = 20, unit = (base - top) / max;
   let out = `<rect x="0" y="0" width="${W}" height="${H}" fill="${C.paper}" rx="12"/>`;
   for (let v = 0; v <= max; v += step) {
     const y = base - v * unit;
@@ -255,7 +255,7 @@ export function barChartScaled(data, { max = 50, step = 10 } = {}) {
   data.forEach((d, i) => {
     const x = 66 + i * 78, h = d.value * unit;
     out += `<rect x="${x}" y="${base - h}" width="50" height="${h}" fill="${cols[i % cols.length]}" stroke="${C.ink}" stroke-width="2" rx="3"/>`;
-    out += `<text x="${x + 25}" y="${base + 28}" font-size="${d.emoji ? 26 : 14}" text-anchor="middle" fill="${C.ink}" font-family="system-ui">${d.emoji || d.label}</text>`;
+    out += `<text x="${x + 25}" y="${base + (d.emoji ? 42 : 28)}" font-size="${d.emoji ? 36 : 14}" text-anchor="middle" fill="${C.ink}" font-family="system-ui">${d.emoji || d.label}</text>`;
   });
   return svg(W, H, out);
 }

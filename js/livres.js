@@ -11,6 +11,8 @@ import { COIN, addCoins, bump, progress, checkBadges, showBadges, confetti, touc
 export const BOOKS = [
   'trois-petits-cochons', 'hibou-peur-du-noir', 'bruno-le-castor', 'la-tuque-magique', 'cabane-a-sucre',
   'jour-de-tempete', 'jardin-de-grand-papa', 'dragon-de-la-ruelle', 'voyage-de-perle', 'robot-de-la-bibliotheque',
+  'la-rentree-de-zoe', 'papa-fait-des-crepes', 'la-tire-collante', 'la-patinoire-du-quartier', 'la-carte-au-tresor-du-grenier',
+  'le-nouvel-ami-de-leo', 'le-geant-du-mont-tranquille', 'le-voyage-d-une-goutte', 'le-lynx-de-la-foret', 'la-vie-des-abeilles',
 ];
 const L = {
   shelf: { fr: 'Mes livres', en: 'My books', zh: zh('我的书', 'wǒ de shū') },
