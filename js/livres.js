@@ -9,6 +9,8 @@ import { screen, backBtn, wallet, sheet } from './ui.js';
 import { COIN, addCoins, bump, progress, checkBadges, showBadges, confetti, touchStreak, dressedOwl } from './game.js';
 
 export const BOOKS = [
+  // niveau 1 (début 2e année) first
+  'minou-le-chat-de-lea', 'il-pleut-sur-la-ville', 'une-journee-au-parc', 'mon-premier-velo', 'le-bonhomme-de-neige-de-nina', 'les-pommes-de-mamie',
   'trois-petits-cochons', 'hibou-peur-du-noir', 'bruno-le-castor', 'la-tuque-magique', 'cabane-a-sucre',
   'jour-de-tempete', 'jardin-de-grand-papa', 'dragon-de-la-ruelle', 'voyage-de-perle', 'robot-de-la-bibliotheque',
   'la-rentree-de-zoe', 'papa-fait-des-crepes', 'la-tire-collante', 'la-patinoire-du-quartier', 'la-carte-au-tresor-du-grenier',

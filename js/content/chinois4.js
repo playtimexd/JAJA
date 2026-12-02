@@ -1099,6 +1099,32 @@ const SENT1 = parseTok(`
 鱼/在/水里。|yú/zài/shuǐ lǐ
 天上/有/白云。|tiān shàng/yǒu/bái yún
 我/会/写字。|wǒ/huì/xiě zì
+小狗/在/跑。|xiǎo gǒu/zài/pǎo
+我/看/电视。|wǒ/kàn/diàn shì
+妈妈/在/洗/衣服。|mā ma/zài/xǐ/yī fu
+小鸡/吃/小虫。|xiǎo jī/chī/xiǎo chóng
+老师/在/上课。|lǎo shī/zài/shàng kè
+爷爷/在/看报。|yé ye/zài/kàn bào
+我/有/一本/书。|wǒ/yǒu/yì běn/shū
+小猴/爱/吃/香蕉。|xiǎo hóu/ài/chī/xiāng jiāo
+花/开/了。|huā/kāi/le
+风/吹/树。|fēng/chuī/shù
+我/在/家里/画画。|wǒ/zài/jiā lǐ/huà huà
+小兔/爱吃/萝卜。|xiǎo tù/ài chī/luó bo
+姐姐/会/唱歌。|jiě jie/huì/chàng gē
+我们/去/公园。|wǒ men/qù/gōng yuán
+小朋友/在/跳舞。|xiǎo péng you/zài/tiào wǔ
+爸爸/开/汽车。|bà ba/kāi/qì chē
+小熊/喜欢/蜂蜜。|xiǎo xióng/xǐ huan/fēng mì
+我/是/小学生。|wǒ/shì/xiǎo xué shēng
+我/的/书/很/新。|wǒ/de/shū/hěn/xīn
+月亮/在/天上。|yuè liang/zài/tiān shàng
+鸭子/在/水里/游。|yā zi/zài/shuǐ lǐ/yóu
+弟弟/在/睡觉。|dì di/zài/shuì jiào
+小猫/爱/吃鱼。|xiǎo māo/ài/chī yú
+哥哥/在/跑步。|gē ge/zài/pǎo bù
+太阳/出来/了。|tài yáng/chū lái/le
+我/爱/读书。|wǒ/ài/dú shū
 `, 'SENT1');
 const SENT2 = parseTok(`
 小明/和/妹妹/去公园。|xiǎo míng/hé/mèi mei/qù gōng yuán
@@ -1114,6 +1140,28 @@ const SENT2 = parseTok(`
 妹妹/坐在/椅子上/画画。|mèi mei/zuò zài/yǐ zi shàng/huà huà
 我/的/书包/是/蓝色的。|wǒ/de/shū bāo/shì/lán sè de
 春天/到了/花儿/开了。|chūn tiān/dào le/huā ér/kāi le
+小狗/在/院子里/跑。|xiǎo gǒu/zài/yuàn zi lǐ/pǎo
+我/想/去/动物园/玩。|wǒ/xiǎng/qù/dòng wù yuán/wán
+妈妈/在/商店/买/菜。|mā ma/zài/shāng diàn/mǎi/cài
+小猫/躺在/沙发上/睡觉。|xiǎo māo/tǎng zài/shā fā shàng/shuì jiào
+我/每天/七点/起床。|wǒ/měi tiān/qī diǎn/qǐ chuáng
+爷爷/在/公园里/散步。|yé ye/zài/gōng yuán lǐ/sàn bù
+夏天/到了/天气/很热。|xià tiān/dào le/tiān qì/hěn rè
+小鱼/在/河里/游来游去。|xiǎo yú/zài/hé lǐ/yóu lái yóu qù
+我/用/铅笔/写字。|wǒ/yòng/qiān bǐ/xiě zì
+同学们/在/操场上/跑步。|tóng xué men/zài/cāo chǎng shàng/pǎo bù
+姐姐/给/我/讲/故事。|jiě jie/gěi/wǒ/jiǎng/gù shi
+冬天/到了/下雪了。|dōng tiān/dào le/xià xuě le
+小明/的/帽子/是/黄色的。|xiǎo míng/de/mào zi/shì/huáng sè de
+我们/都/爱/祖国。|wǒ men/dōu/ài/zǔ guó
+天上/飘着/白云。|tiān shàng/piāo zhe/bái yún
+大象/用/鼻子/喝水。|dà xiàng/yòng/bí zi/hē shuǐ
+小蜜蜂/在/花丛中/采蜜。|xiǎo mì fēng/zài/huā cóng zhōng/cǎi mì
+我/看见/一只/小松鼠。|wǒ/kàn jiàn/yì zhī/xiǎo sōng shǔ
+哥哥/会/骑/自行车。|gē ge/huì/qí/zì xíng chē
+弟弟/正在/客厅里/看书。|dì di/zhèng zài/kè tīng lǐ/kàn shū
+爸爸/下班/回到/家里。|bà ba/xià bān/huí dào/jiā lǐ
+我/最/喜欢/吃/饺子。|wǒ/zuì/xǐ huan/chī/jiǎo zi
 `, 'SENT2');
 const SENT3 = parseTok(`
 下雨了，/小明/打着/红雨伞/去/上学。|xià yǔ le/xiǎo míng/dǎ zhe/hóng yǔ sǎn/qù/shàng xué
@@ -1127,6 +1175,20 @@ const SENT3 = parseTok(`
 我/的/好朋友/小华/很爱/帮助/别人。|wǒ/de/hǎo péng you/xiǎo huá/hěn ài/bāng zhù/bié ren
 周末，/我们/全家/去/动物园/看/大象。|zhōu mò/wǒ men/quán jiā/qù/dòng wù yuán/kàn/dà xiàng
 我/和/爸爸/去/海边/玩/沙子。|wǒ/hé/bà ba/qù/hǎi biān/wán/shā zi
+早上，/我/和/妈妈/一起/去/菜市场。|zǎo shang/wǒ/hé/mā ma/yì qǐ/qù/cài shì chǎng
+春天来了，/小草/从/土里/钻出来。|chūn tiān lái le/xiǎo cǎo/cóng/tǔ lǐ/zuān chū lái
+小明/不小心/摔倒了，/同学们/马上/扶起/他。|xiǎo míng/bù xiǎo xīn/shuāi dǎo le/tóng xué men/mǎ shàng/fú qǐ/tā
+晚上，/爸爸/给我/讲了/一个/有趣的/故事。|wǎn shang/bà ba/gěi wǒ/jiǎng le/yí gè/yǒu qù de/gù shi
+小蝌蚪/慢慢/长大/变成了/小青蛙。|xiǎo kē dǒu/màn màn/zhǎng dà/biàn chéng le/xiǎo qīng wā
+下课了，/同学们/都/跑到/操场上/玩。|xià kè le/tóng xué men/dōu/pǎo dào/cāo chǎng shàng/wán
+我/的/书包里/有/一个/文具盒。|wǒ/de/shū bāo lǐ/yǒu/yí gè/wén jù hé
+小花猫/抓到了/一只/调皮的/小老鼠。|xiǎo huā māo/zhuā dào le/yì zhī/tiáo pí de/xiǎo lǎo shǔ
+大雨/过后，/天空/出现了/美丽的/彩虹。|dà yǔ/guò hòu/tiān kōng/chū xiàn le/měi lì de/cǎi hóng
+过年了，/我们/全家/围坐在/一起/包饺子。|guò nián le/wǒ men/quán jiā/wéi zuò zài/yì qǐ/bāo jiǎo zi
+小猴子/爬到/高高的/树上/摘/桃子。|xiǎo hóu zi/pá dào/gāo gāo de/shù shàng/zhāi/táo zi
+森林里/住着/许多/可爱的/小动物。|sēn lín lǐ/zhù zhe/xǔ duō/kě ài de/xiǎo dòng wù
+星期天，/我/和/弟弟/去/爷爷家/玩。|xīng qī tiān/wǒ/hé/dì di/qù/yé ye jiā/wán
+月亮/升起来了，/星星/也/出来了。|yuè liang/shēng qǐ lái le/xīng xing/yě/chū lái le
 `, 'SENT3');
 const c42 = {
   id: 'c42', icon: '🧵',
@@ -1337,6 +1399,36 @@ const STORY = [
     qs: [['谁在门口等小猫？|shéi zài mén kǒu děng xiǎo māo', '小狗|xiǎo gǒu', '小鸟|xiǎo niǎo;妈妈|mā ma;弟弟|dì di'], ['小猫的嘴里有什么？|xiǎo māo de zuǐ lǐ yǒu shén me', '一条小鱼|yì tiáo xiǎo yú', '一只小鸟|yì zhī xiǎo niǎo;一个苹果|yí gè píng guǒ;一块面包|yí kuài miàn bāo'], ['它们一起做了什么？|tā men yì qǐ zuò le shén me', '吃鱼|chī yú', '睡觉|shuì jiào;玩球|wán qiú;唱歌|chàng gē']] },
   { id: 's10', lv: 3, sents: ['我有一个好朋友，他叫小华。|wǒ yǒu yí gè hǎo péng you tā jiào xiǎo huá', '小华很爱帮助别人。|xiǎo huá hěn ài bāng zhù bié ren', '下雨了，他把伞借给了同学。|xià yǔ le tā bǎ sǎn jiè gěi le tóng xué', '他自己跑回了家。|tā zì jǐ pǎo huí le jiā'],
     qs: [['我的好朋友叫什么？|wǒ de hǎo péng you jiào shén me', '小华|xiǎo huá', '小明|xiǎo míng;小美|xiǎo měi;小红|xiǎo hóng'], ['小华把什么借给了同学？|xiǎo huá bǎ shén me jiè gěi le tóng xué', '伞|sǎn', '书|shū;笔|bǐ;球|qiú'], ['小华是怎样的孩子？|xiǎo huá shì zěn yàng de hái zi', '爱帮助别人|ài bāng zhù bié ren', '爱哭|ài kū;爱睡觉|ài shuì jiào;爱生气|ài shēng qì'], ['小华自己怎么回家的？|xiǎo huá zì jǐ zěn me huí jiā de', '跑回家|pǎo huí jiā', '坐车回家|zuò chē huí jiā;骑车回家|qí chē huí jiā;走路回家|zǒu lù huí jiā']] },
+  { id: 's11', lv: 1, sents: ['我有一个小书包。|wǒ yǒu yí gè xiǎo shū bāo', '书包是蓝色的。|shū bāo shì lán sè de', '里面有一本书。|lǐ miàn yǒu yì běn shū'],
+    qs: [['我有什么？|wǒ yǒu shén me', '小书包|xiǎo shū bāo', '小帽子|xiǎo mào zi;小雨伞|xiǎo yǔ sǎn;小皮球|xiǎo pí qiú'], ['书包是什么颜色的？|shū bāo shì shén me yán sè de', '蓝色|lán sè', '红色|hóng sè;绿色|lǜ sè;黄色|huáng sè'], ['书包里面有什么？|shū bāo lǐ miàn yǒu shén me', '一本书|yì běn shū', '一支笔|yì zhī bǐ;一个苹果|yí gè píng guǒ;一只猫|yì zhī māo']] },
+  { id: 's12', lv: 1, sents: ['春天到了。|chūn tiān dào le', '花开了，草绿了。|huā kāi le cǎo lǜ le', '小燕子飞回来了。|xiǎo yàn zi fēi huí lái le'],
+    qs: [['现在是什么季节？|xiàn zài shì shén me jì jié', '春天|chūn tiān', '冬天|dōng tiān;夏天|xià tiān;秋天|qiū tiān'], ['谁飞回来了？|shéi fēi huí lái le', '小燕子|xiǎo yàn zi', '小松鼠|xiǎo sōng shǔ;小兔子|xiǎo tù zi;小蚂蚁|xiǎo mǎ yǐ'], ['草是什么颜色的？|cǎo shì shén me yán sè de', '绿色|lǜ sè', '黄色|huáng sè;白色|bái sè;红色|hóng sè']] },
+  { id: 's13', lv: 1, sents: ['弟弟四岁了。|dì di sì suì le', '他爱吃糖。|tā ài chī táng', '妈妈说，吃糖要刷牙。|mā ma shuō chī táng yào shuā yá'],
+    qs: [['弟弟几岁了？|dì di jǐ suì le', '四岁|sì suì', '三岁|sān suì;五岁|wǔ suì;六岁|liù suì'], ['弟弟爱吃什么？|dì di ài chī shén me', '糖|táng', '菜|cài;饭|fàn;鱼|yú'], ['吃糖以后要做什么？|chī táng yǐ hòu yào zuò shén me', '刷牙|shuā yá', '洗手|xǐ shǒu;睡觉|shuì jiào;跑步|pǎo bù']] },
+  { id: 's14', lv: 1, sents: ['小猫在睡觉。|xiǎo māo zài shuì jiào', '小狗在门口玩球。|xiǎo gǒu zài mén kǒu wán qiú', '小鸟在窗外唱歌。|xiǎo niǎo zài chuāng wài chàng gē'],
+    qs: [['谁在睡觉？|shéi zài shuì jiào', '小猫|xiǎo māo', '小狗|xiǎo gǒu;小鸟|xiǎo niǎo;小鱼|xiǎo yú'], ['小狗在做什么？|xiǎo gǒu zài zuò shén me', '玩球|wán qiú', '睡觉|shuì jiào;唱歌|chàng gē;吃饭|chī fàn'], ['小鸟在哪里唱歌？|xiǎo niǎo zài nǎ lǐ chàng gē', '窗外|chuāng wài', '门口|mén kǒu;屋里|wū lǐ;水里|shuǐ lǐ']] },
+  { id: 's15', lv: 1, sents: ['星期天，我去外婆家。|xīng qī tiān wǒ qù wài pó jiā', '外婆给我做了面条。|wài pó gěi wǒ zuò le miàn tiáo', '面条很好吃。|miàn tiáo hěn hǎo chī'],
+    qs: [['我去谁家？|wǒ qù shéi jiā', '外婆家|wài pó jiā', '奶奶家|nǎi nai jiā;老师家|lǎo shī jiā;同学家|tóng xué jiā'], ['外婆做了什么？|wài pó zuò le shén me', '面条|miàn tiáo', '饺子|jiǎo zi;米饭|mǐ fàn;蛋糕|dàn gāo'], ['面条怎么样？|miàn tiáo zěn me yàng', '很好吃|hěn hǎo chī', '很难吃|hěn nán chī;很冷|hěn lěng;很咸|hěn xián']] },
+  { id: 's16', lv: 1, sents: ['太阳出来了。|tài yáng chū lái le', '天很蓝，云很白。|tiān hěn lán yún hěn bái', '我和哥哥去放风筝。|wǒ hé gē ge qù fàng fēng zheng'],
+    qs: [['天是什么颜色的？|tiān shì shén me yán sè de', '蓝色|lán sè', '红色|hóng sè;黑色|hēi sè;绿色|lǜ sè'], ['谁和我去放风筝？|shéi hé wǒ qù fàng fēng zheng', '哥哥|gē ge', '姐姐|jiě jie;弟弟|dì di;爸爸|bà ba'], ['他们去做什么？|tā men qù zuò shén me', '放风筝|fàng fēng zheng', '游泳|yóu yǒng;踢球|tī qiú;画画|huà huà']] },
+  { id: 's17', lv: 1, sents: ['我养了一条金鱼。|wǒ yǎng le yì tiáo jīn yú', '金鱼是红色的。|jīn yú shì hóng sè de', '它住在鱼缸里。|tā zhù zài yú gāng lǐ'],
+    qs: [['我养了什么？|wǒ yǎng le shén me', '一条金鱼|yì tiáo jīn yú', '一只小猫|yì zhī xiǎo māo;一只小鸟|yì zhī xiǎo niǎo;一只小狗|yì zhī xiǎo gǒu'], ['金鱼是什么颜色的？|jīn yú shì shén me yán sè de', '红色|hóng sè', '黑色|hēi sè;白色|bái sè;蓝色|lán sè'], ['金鱼住在哪里？|jīn yú zhù zài nǎ lǐ', '鱼缸里|yú gāng lǐ', '树上|shù shàng;草地上|cǎo dì shàng;盒子里|hé zi lǐ']] },
+  { id: 's18', lv: 1, sents: ['下课了。|xià kè le', '同学们跑到操场上。|tóng xué men pǎo dào cāo chǎng shàng', '有的跳绳，有的踢球。|yǒu de tiào shéng yǒu de tī qiú'],
+    qs: [['下课了，同学们跑到哪里？|xià kè le tóng xué men pǎo dào nǎ lǐ', '操场|cāo chǎng', '教室|jiào shì;食堂|shí táng;家里|jiā lǐ'], ['他们在操场上做什么？|tā men zài cāo chǎng shàng zuò shén me', '跳绳和踢球|tiào shéng hé tī qiú', '看书和写字|kàn shū hé xiě zì;吃饭和睡觉|chī fàn hé shuì jiào;画画和唱歌|huà huà hé chàng gē']] },
+  { id: 's19', lv: 2, sents: ['周末，我和爸爸去爬山。|zhōu mò wǒ hé bà ba qù pá shān', '山上有很多树和花。|shān shàng yǒu hěn duō shù hé huā', '我们在山顶吃了面包。|wǒ men zài shān dǐng chī le miàn bāo'],
+    qs: [['我和谁去爬山？|wǒ hé shéi qù pá shān', '爸爸|bà ba', '妈妈|mā ma;哥哥|gē ge;老师|lǎo shī'], ['山上有什么？|shān shàng yǒu shén me', '很多树和花|hěn duō shù hé huā', '很多房子和车|hěn duō fáng zi hé chē;很多鱼和虾|hěn duō yú hé xiā;很多书和笔|hěn duō shū hé bǐ'], ['他们在山顶吃了什么？|tā men zài shān dǐng chī le shén me', '面包|miàn bāo', '苹果|píng guǒ;米饭|mǐ fàn;饺子|jiǎo zi']] },
+  { id: 's20', lv: 2, sents: ['小蜗牛慢慢地往树上爬。|xiǎo wō niú màn màn de wǎng shù shàng pá', '小鸟说，你爬不上去。|xiǎo niǎo shuō nǐ pá bú shàng qù', '蜗牛不回答，还是一步一步爬。|wō niú bù huí dá hái shì yí bù yí bù pá', '秋天，它吃到了红红的果子。|qiū tiān tā chī dào le hóng hóng de guǒ zi'],
+    qs: [['蜗牛往哪里爬？|wō niú wǎng nǎ lǐ pá', '树上|shù shàng', '水里|shuǐ lǐ;草地上|cǎo dì shàng;天上|tiān shàng'], ['小鸟说了什么？|xiǎo niǎo shuō le shén me', '你爬不上去|nǐ pá bú shàng qù', '你真快|nǐ zhēn kuài;你真漂亮|nǐ zhēn piào liang;你饿了吗|nǐ è le ma'], ['蜗牛是怎么爬的？|wō niú shì zěn me pá de', '一步一步爬|yí bù yí bù pá', '飞上去|fēi shàng qù;跳上去|tiào shàng qù;跑上去|pǎo shàng qù'], ['蜗牛吃到了什么？|wō niú chī dào le shén me', '红红的果子|hóng hóng de guǒ zi', '绿绿的草|lǜ lǜ de cǎo;白白的云|bái bái de yún;黄黄的沙|huáng huáng de shā']] },
+  { id: 's21', lv: 2, sents: ['我的同桌叫小美。|wǒ de tóng zhuō jiào xiǎo měi', '她有一双大眼睛。|tā yǒu yì shuāng dà yǎn jing', '她唱歌很好听。|tā chàng gē hěn hǎo tīng'],
+    qs: [['我的同桌叫什么？|wǒ de tóng zhuō jiào shén me', '小美|xiǎo měi', '小华|xiǎo huá;小明|xiǎo míng;小红|xiǎo hóng'], ['小美有什么？|xiǎo měi yǒu shén me', '一双大眼睛|yì shuāng dà yǎn jing', '一顶红帽子|yì dǐng hóng mào zi;一把新伞|yì bǎ xīn sǎn;一条小狗|yì tiáo xiǎo gǒu'], ['小美唱歌怎么样？|xiǎo měi chàng gē zěn me yàng', '很好听|hěn hǎo tīng', '很难听|hěn nán tīng;很小声|hěn xiǎo shēng;很吵|hěn chǎo']] },
+  { id: 's22', lv: 2, sents: ['今天我值日。|jīn tiān wǒ zhí rì', '我擦黑板，扫地，还浇了花。|wǒ cā hēi bǎn sǎo dì hái jiāo le huā', '老师夸我是个勤快的孩子。|lǎo shī kuā wǒ shì gè qín kuài de hái zi'],
+    qs: [['今天我做什么？|jīn tiān wǒ zuò shén me', '值日|zhí rì', '考试|kǎo shì;画画|huà huà;唱歌|chàng gē'], ['我擦了什么？|wǒ cā le shén me', '黑板|hēi bǎn', '桌子|zhuō zi;窗户|chuāng hu;书|shū'], ['我给什么浇了水？|wǒ gěi shén me jiāo le shuǐ', '花|huā', '树|shù;菜|cài;草|cǎo'], ['老师夸我什么？|lǎo shī kuā wǒ shén me', '勤快|qín kuài', '懒|lǎn;调皮|tiáo pí;胆小|dǎn xiǎo']] },
+  { id: 's23', lv: 3, sents: ['小明的鞋带松了。|xiǎo míng de xié dài sōng le', '他蹲下来，想自己系好。|tā dūn xià lái xiǎng zì jǐ jì hǎo', '试了三次，终于系好了。|shì le sān cì zhōng yú jì hǎo le', '他开心地笑了。|tā kāi xīn de xiào le'],
+    qs: [['什么松了？|shén me sōng le', '鞋带|xié dài', '书包带|shū bāo dài;帽子|mào zi;衣服|yī fu'], ['他试了几次？|tā shì le jǐ cì', '三次|sān cì', '一次|yí cì;两次|liǎng cì;五次|wǔ cì'], ['他是怎么系好的？|tā shì zěn me jì hǎo de', '自己系好|zì jǐ jì hǎo', '妈妈帮他系|mā ma bāng tā jì;老师帮他系|lǎo shī bāng tā jì;同学帮他系|tóng xué bāng tā jì'], ['最后他怎么样？|zuì hòu tā zěn me yàng', '开心地笑了|kāi xīn de xiào le', '难过地哭了|nán guò de kū le;生气地走了|shēng qì de zǒu le;害怕地跑了|hài pà de pǎo le']] },
+  { id: 's24', lv: 3, sents: ['夏天的晚上很热。|xià tiān de wǎn shang hěn rè', '我们全家坐在院子里乘凉。|wǒ men quán jiā zuò zài yuàn zi lǐ chéng liáng', '奶奶摇着扇子，给我讲牛郎织女的故事。|nǎi nai yáo zhe shàn zi gěi wǒ jiǎng niú láng zhī nǚ de gù shi', '天上的星星一闪一闪的。|tiān shàng de xīng xing yì shǎn yì shǎn de'],
+    qs: [['夏天的晚上怎么样？|xià tiān de wǎn shang zěn me yàng', '很热|hěn rè', '很冷|hěn lěng;下大雪|xià dà xuě;刮大风|guā dà fēng'], ['全家坐在哪里乘凉？|quán jiā zuò zài nǎ lǐ chéng liáng', '院子里|yuàn zi lǐ', '教室里|jiào shì lǐ;车里|chē lǐ;海边|hǎi biān'], ['谁给我讲故事？|shéi gěi wǒ jiǎng gù shi', '奶奶|nǎi nai', '爷爷|yé ye;爸爸|bà ba;姐姐|jiě jie'], ['奶奶手里拿着什么？|nǎi nai shǒu lǐ ná zhe shén me', '扇子|shàn zi', '书|shū;帽子|mào zi;雨伞|yǔ sǎn']] },
+  { id: 's25', lv: 3, sents: ['小熊想吃蜂蜜，可是蜂蜜在高高的树上。|xiǎo xióng xiǎng chī fēng mì kě shì fēng mì zài gāo gāo de shù shàng', '它爬不上去，急得直哭。|tā pá bú shàng qù jí de zhí kū', '小猴看见了，爬上树摘下蜂窝。|xiǎo hóu kàn jiàn le pá shàng shù zhāi xià fēng wō', '小熊吃到了甜甜的蜂蜜，说，谢谢你。|xiǎo xióng chī dào le tián tián de fēng mì shuō xiè xie nǐ'],
+    qs: [['小熊想吃什么？|xiǎo xióng xiǎng chī shén me', '蜂蜜|fēng mì', '苹果|píng guǒ;桃子|táo zi;香蕉|xiāng jiāo'], ['谁帮了小熊？|shéi bāng le xiǎo xióng', '小猴|xiǎo hóu', '小兔|xiǎo tù;小鸟|xiǎo niǎo;小狗|xiǎo gǒu'], ['小熊为什么哭？|xiǎo xióng wèi shén me kū', '爬不上去|pá bú shàng qù', '摔倒了|shuāi dǎo le;没有朋友|méi yǒu péng you;肚子疼|dù zi téng'], ['蜂蜜是什么味道的？|fēng mì shì shén me wèi dào de', '甜甜的|tián tián de', '酸酸的|suān suān de;苦苦的|kǔ kǔ de;辣辣的|là là de']] },
 ].map((s) => ({
   id: s.id, lv: s.lv,
   hz: s.sents.map((x) => hp(x).hz).join(''), py: s.sents.map((x) => hp(x).py).join(' '),

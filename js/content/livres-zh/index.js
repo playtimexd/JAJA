@@ -24,4 +24,10 @@ export const BOOKS = [
   // level 3 — 70–120 per page
   'zh-mooncakes',
   'zh-dragon-boat',
+  'zh-learn-swim',
+  'zh-lost-puppy',
+  'zh-library-secret',
+  'zh-old-photos',
+  'zh-space-dream',
+  'zh-power-cut',
 ];
